@@ -1,17 +1,16 @@
 # companion-module-denon-dn-500bd-mkii
 
-Provides essential control over TCP, for more info look in HELP.md
+Bitfocus Companion module. Controls the Denon Professional DN-500BD MKII Blu-ray, DVD and CD player.
 
-**V0.0.1** 
-* Added all commands except the two listed in HELP.MD
-* Missing presets
-* Missing feedback
+See [HELP.md](./companion/HELP.md), [CHANGELOG.md](./companion/CHANGELOG.md) and [LICENSE](./LICENSE).
 
-**V0.0.2**
-* Indent fixes / Cleanup before adding presets
+## Development
 
-**V1.0.0**
-* Added Presets for all commands
+Requires Node.js 26 and Yarn 4 (via corepack).
 
-**V1.0.1**
-* Fixed some spelling errors
+```sh
+yarn install
+yarn format    # prettier
+yarn test
+yarn package   # build the module package
+```

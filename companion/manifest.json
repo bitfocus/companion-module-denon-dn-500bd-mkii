@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "denon-dn-500bd-mkii",
+	"name": "denon-dn-500bd-mkii",
+	"shortname": "DN-500BD MKII",
+	"description": "Controls the Denon Professional DN-500BD MKII Blu-ray, DVD and CD player",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-denon-dn-500bd-mkii.git",
+	"bugs": "https://github.com/bitfocus/companion-module-denon-dn-500bd-mkii/issues",
+	"maintainers": [
+		{
+			"name": "Andreas H. Thomsen",
+			"email": "mc-hauge@hotmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Denon Professional",
+	"products": ["DN-500BD MKII"],
+	"keywords": ["DVD player", "Blu-ray player"]
+}
